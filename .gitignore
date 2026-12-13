@@ -1,0 +1,13 @@
+.venv/
+node_modules/
+dist/
+.__mf__temp/
+__pycache__/
+.pytest_cache/
+backend/data/
+.env
+DEMO_PASSWORDS.txt
+.DS_Store
+tools/
+reports/
+.wheels/
